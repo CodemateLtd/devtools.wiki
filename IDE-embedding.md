@@ -1,3 +1,13 @@
+## Testing a DevTools build embedded in an IDE
+
+From the repro root, run:
+
+```console
+./tool/update_flutter_sdk.sh
+./tool/build_release.sh
+dart pub global activate --source path /path/to/devtools/packages/devtools
+```
+
 ## Differences to running in a browser
 
 There are several differences when DevTools is embedded within IDEs. These are important to know about, as they can significantly effect the UI.
