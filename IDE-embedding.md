@@ -5,7 +5,7 @@ From the repro root, run:
 ```console
 ./tool/update_flutter_sdk.sh
 ./tool/build_release.sh
-dart pub global activate --source path /path/to/devtools/packages/devtools
+dart pub global activate --source path ./packages/devtools
 ```
 
 ## Differences to running in a browser
