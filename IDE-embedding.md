@@ -1,11 +1,23 @@
 ## Differences to running in a browser
 
-There are several differences when DevTools run within IDEs.
+There are several differences when DevTools is embedded within IDEs. These are important to know about, as they can significantly effect the UI.
 
-In VSCode, users can open individual pages of the DevTools via the "Dart: Open DevTools" command:
+### Navigation
+
+DevTools pages can be shown individually, without the main DevTools tab navigation.
+
+In VSCode, users can open these individual pages via the "Dart: Open DevTools" command:
 
 <img width="218" alt="Screenshot 2021-08-05 at 15 53 44" src="https://user-images.githubusercontent.com/756862/128353181-b9ac527f-2b7e-45bc-bcfc-5fbbe51e3274.png">
 
-The main DevTools tab navigation is not shown, instead users can open multiple DevTools screens and arrange them using VSCode's UI:
+Pages can be opened in different tabs, and can be arranged using VSCode's UI:
 
 <img width="600" alt="Screenshot 2021-08-05 at 16 32 33" src="https://user-images.githubusercontent.com/756862/128358667-4256f571-57a9-47b2-9263-5c4cc7ff19e6.png">
+
+### Interface
+
+When embedded in an IDE, the UI defaults to _dense mode_, with smaller paddings and sizings. Dense mode can be enabled in settings when running in a browser.
+
+DevTools has three elements of the IDE's theme passed to it: foreground color, background color and font size.
+
+If the IDE's background color is sufficiently dark or light (based on luminance), DevTools uses it as its own background color, and uses the appropriate light or dark mode. This means the background color of DevTools can be different in IDEs than on the web.
