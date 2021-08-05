@@ -1,4 +1,4 @@
-## Testing a DevTools build embedded in an IDE
+## Testing DevTools embedded in an IDE
 
 From the repro root, run:
 
