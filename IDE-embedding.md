@@ -10,7 +10,7 @@ dart pub global activate --source path ./packages/devtools
 
 ## Differences to running in a browser
 
-There are several differences when DevTools is embedded within IDEs. These are important to know about, as they can significantly effect the UI.
+There are several differences when DevTools is embedded within IDEs. These are important to know about, as they significantly change the UI.
 
 ### Navigation
 
