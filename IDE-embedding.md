@@ -41,7 +41,7 @@ When embedded in an IDE, the UI defaults to _dense mode_, with smaller paddings 
 
 DevTools has three elements of the IDE's theme passed to it: foreground color, background color and font size.
 
-If the IDE's background color is sufficiently dark or light (based on luminance), DevTools uses it as its own background color, and uses the appropriate light or dark mode. The background color of DevTools will probably be different when embedded in an IDE than when running in a web browser.
+If the IDE's background color is sufficiently dark or light (based on luminance), DevTools uses it as its own background color, and uses the appropriate light or dark mode. The base color of DevTools will probably be different when embedded in an IDE than when running in a web browser.
 
 ### Restrictions
 
