@@ -33,3 +33,9 @@ When embedded in an IDE, the UI defaults to _dense mode_, with smaller paddings 
 DevTools has three elements of the IDE's theme passed to it: foreground color, background color and font size.
 
 If the IDE's background color is sufficiently dark or light (based on luminance), DevTools uses it as its own background color, and uses the appropriate light or dark mode. This means the background color of DevTools can be different in IDEs than on the web.
+
+### Restrictions
+
+In VSCode, the iframe hosting DevTools is sandboxed, placing restrictions on what it can do. For example `allow-popups` is not enabled, so DevTools cannot directly open other URLs.
+
+The allowed restrictions are `allow-scripts allow-forms allow-same-origin allow-pointer-lock allow-downloads`, anything else in [the full list of restrictions](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe#attr-sandbox) is not permitted.
