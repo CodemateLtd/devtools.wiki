@@ -1,12 +1,21 @@
 ## Testing DevTools embedded in an IDE
 
-From the repro root, run:
+First, create a release build. In the DevTools repro root, run:
 
 ```console
 ./tool/update_flutter_sdk.sh
 ./tool/build_release.sh
+```
+
+This will install the version of Flutter specified in `flutter-version.txt` to the `flutter-sdk` directory, and do a release build of DevTools.
+
+Then run:
+
+```console
 dart pub global activate --source path ./packages/devtools
 ```
+
+This will make IDEs use your build of DevTools.
 
 ## Differences to running in a browser
 
